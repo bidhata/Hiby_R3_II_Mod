@@ -6,14 +6,21 @@ The goal is to provide a collection of firmware patches, UI enhancements, and sy
 
 ---
 
-## 🚀 The Mission: Support the Development
+**Please Remember:** I'm not a developer — I'm just a **curious reverse-engineering addict** who can't resist poking at firmware to see what happens. 😄
 
-To start the development and testing of these mods, I need the actual hardware. I am currently raising funds to purchase a **HiBy R3 Pro II** device. 
-
-### **Target: $200 USD** 🎯
-Your support will directly fund the purchase of the device for reverse engineering and firmware testing.
-
-💖 **[Sponsor me on GitHub](https://github.com/sponsors/bidhata)**
+I basically flip every switch I can find, cross my fingers, and release the modded firmware into the wild. There's no way I can test every single feature or setting on my own. So think of this as a community experiment: you break it, test it, report it, and together we'll figure out what actually works and what still needs tweaking. Every bug report, success story, and weird discovery helps make the next release better. Without your feedback, I'm just a guy enthusiastically pressing random buttons in an editor.
+>I am currently raising funds to purchase other HiBy devices to expand this modding ecosystem.
+> 
+> ### 🎯 Target: $200 USD
+> Your support directly funds the purchase of hardware for reverse engineering and firmware testing. Next Targetted device Hiby R3 Pro II.
+> 
+> **💖 [Sponsor me on GitHub](https://github.com/sponsors/bidhata?frequency=one-time&sponsor=bidhata)**
+>
+> via **USDT :** 0xcb6989985389f0a983bb20582d97e665128735e1 ( BEP20 )
+>
+> via **Paypal :** bidhata@gmail.com 
+>
+> **Every dollar keeps this project alive and motivates future updates!**
 
 ---
 
